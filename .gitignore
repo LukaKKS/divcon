@@ -1,0 +1,14 @@
+# secrets
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# outputs
+results/
+*.csv
+*.log
